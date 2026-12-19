@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "pack_name": "Core Set",
+  "cards": [
+    {
+      "name": "Infantry Strike",
+      "provider": "Russia",
+      "cost": 10,
+      "art": "infantry_offensives.png",
+      "attributes": {
+        "cost_small_arms": 1,
+        "cost_supplies": 2,
+        "add_rank": 1,
+        "damage_morale": 0.1,
+        "damage_mp": 1
+      }
+    }
+  ]
+}
