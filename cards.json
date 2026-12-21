@@ -13,19 +13,49 @@
         "cost_supplies": 2,
         "add_rank": 1,
         "damage_morale": 0.1,
-        "damage_mp": 1
-      }
-    },
-    {
-      "name": "Administer Bureaucracy",
+        "damage_mp": 1}
+      },
+      {
+      "name": "Propaganda Broadcast",
       "provider": "Russia",
       "cost": 5,
-      "art": "infantry_offensives.png",
+      "art": "propaganda_broadcast.png",
       "Description":"",
       "attributes": {
         "draws_now": 1,
-        "plays": 1
+        "plays": 1,
+        "sympathy_for_russia":2}
+      },
+      {
+      "name": "Censor News",
+      "provider": "CIA",
+      "cost": 10,
+      "art": "censor_news.png",
+      "Description":"",
+      "attributes": {
+        "draws_now": 2,
+        "plays": 1}
+      },
+      {
+      "name": "Purge: Cabinet",
+      "provider": "Russia",
+      "cost": 30,
+      "art": "purge_cabinet.png",
+      "Description":"",
+      "attributes": {
+        "draws_now": 1,
+        "plays": 2}
+      },
+      {
+      "name": "Purge: Traitors",
+      "provider": "Russia",
+      "cost": 20,
+      "art": "purge_traitors.png",
+      "Description":"",
+      "attributes": {
+        "draws_now": 1,
+        "plays": 1}
       }
-    }
+    
   ]
 }
