@@ -55,7 +55,7 @@
       "attributes": {
         "draws_now": 4,
         "plays": 1}
-      }
+      },
       {
       "name": "Gather Intel",
       "provider": "CIA",
@@ -93,7 +93,7 @@
       "attributes": {
         "draws_now": 1,
         "plays": 1}
-      },  
+      }
   
   ]
 }
