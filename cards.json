@@ -56,6 +56,44 @@
         "draws_now": 4,
         "plays": 1}
       }
-    
+      {
+      "name": "Gather Intel",
+      "provider": "CIA",
+      "cost": 1,
+      "art": "censor_news.png",
+      "Description":"Collect intel resource from your radiotowers. More targets to surveil, more intel.",
+      "attributes": {
+        "plays": 1}
+      },
+      {
+      "name": "Intel: Recon",
+      "provider": "CIA",
+      "cost": 10,
+      "art": "censor_news.png",
+      "Description":"Reveal enemy units within your radiotower, but you must spend intel.",
+      "attributes": {
+        "plays": 1}
+      },
+      {
+      "name": "Narrative: Winning the war",
+      "provider": "CIA",
+      "cost": 10,
+      "art": "censor_news.png",
+      "Description":"Cards of {} tag type get consequences. If played outside your turn, gain 2 plays. Gain 1 draw per army in battle.",
+      "attributes": {
+        "draws_now": 2,
+        "plays": 1}
+      },  
+      {
+      "name": "UN Speech",
+      "provider": "CIA",
+      "cost": 10,
+      "art": "censor_news.png",
+      "Description":"Advocating our cause internationally, through NGOs.",
+      "attributes": {
+        "draws_now": 1,
+        "plays": 1}
+      },  
+  
   ]
 }
