@@ -20,7 +20,7 @@
       "provider": "Russia",
       "cost": 5,
       "art": "propaganda_broadcast.png",
-      "Description":"",
+      "description":"",
       "attributes": {
         "draws_now": 1,
         "plays": 1,
@@ -31,7 +31,7 @@
       "provider": "CIA",
       "cost": 10,
       "art": "censor_news.png",
-      "Description":"",
+      "description":"",
       "attributes": {
         "draws_now": 2,
         "plays": 1}
@@ -41,7 +41,7 @@
       "provider": "Russia",
       "cost": 30,
       "art": "purge_cabinet.png",
-      "Description":"",
+      "description":"",
       "attributes": {
         "draws_now": 1,
         "plays": 2}
@@ -51,7 +51,7 @@
       "provider": "Russia",
       "cost": 20,
       "art": "purge_traitors.png",
-      "Description":"",
+      "description":"",
       "attributes": {
         "draws_now": 4,
         "plays": 1}
@@ -61,7 +61,7 @@
       "provider": "CIA",
       "cost": 1,
       "art": "censor_news.png",
-      "Description":"Collect intel resource from your radiotowers. More targets to surveil, more intel.",
+      "description":"Collect intel resource from your radiotowers. More targets to surveil, more intel.",
       "attributes": {
         "plays": 1}
       },
@@ -70,7 +70,7 @@
       "provider": "CIA",
       "cost": 10,
       "art": "censor_news.png",
-      "Description":"Reveal enemy units within your radiotower, but you must spend intel.",
+      "description":"Reveal enemy units within your radiotower, but you must spend intel.",
       "attributes": {
         "plays": 1}
       },
@@ -79,7 +79,7 @@
       "provider": "CIA",
       "cost": 10,
       "art": "censor_news.png",
-      "Description":"Cards of {} tag type get consequences. If played outside your turn, gain 2 plays. Gain 1 draw per army in battle.",
+      "description":"Cards of {} tag type get consequences. If played outside your turn, gain 2 plays. Gain 1 draw per army in battle.",
       "attributes": {
         "draws_now": 2,
         "plays": 1}
@@ -89,7 +89,7 @@
       "provider": "CIA",
       "cost": 10,
       "art": "censor_news.png",
-      "Description":"Advocating our cause internationally, through NGOs.",
+      "description":"Advocating our cause internationally, through NGOs.",
       "attributes": {
         "draws_now": 1,
         "plays": 1}
