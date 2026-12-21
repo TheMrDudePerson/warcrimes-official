@@ -93,7 +93,18 @@
       "attributes": {
         "draws_now": 1,
         "plays": 1}
+      },
+      {
+      "name": "Pat Metheny Concert",
+      "provider": "CIA",
+      "cost": 10,
+      "art": "censor_news.png",
+      "description":"Advocating our cause internationally, through NGOs.",
+      "attributes": {
+        "draws_now": 1,
+        "plays": 1}
       }
+    
   
   ]
 }
